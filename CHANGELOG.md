@@ -1,3 +1,7 @@
+# 0.3.2
+
+12.1.7 toc update
+
 # 0.3.1
 
 12.1.5 toc update
